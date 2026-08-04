@@ -1,0 +1,7 @@
+{
+  "package_prefixes": "com.\nio.\norg.\ngames.",
+  "video_extensions": "mp4\nmkv",
+  "whitelist_extensions": "pak",
+  "obb_whitelist": "com.meta.environment.prod.stinson.launchpad\ncom.meta.federatedcomputing.oculus\ncom.meta.handseducationmodule\ncom.meta.rl.trust.service\ncom.oculus.accountscenter\ncom.oculus.browser\ncom.oculus.explore\ncom.oculus.guidebook\ncom.oculus.helpcenter\ncom.oculus.horizonmediaplayer\ncom.oculus.metacam\ncom.oculus.mrds\ncom.oculus.remotedesktop\ncom.oculus.socialplatform\ncom.oculus.store\ncom.oculus.tv\ncom.oculus.vrprivacycheckup\ncom.oculus.vrshell\ncom.oculus.avatareditor\ncom.oculus.backuptransportservice\ncom.oculus.facebook\ncom.oculus.hzosgallery\ncom.oculus.igvr\ncom.oculus.magicislandcastingservice\ncom.oculus.mobile_mrc_setup\ncom.oculus.shellenv\ncom.oculus.xrstreamingclient\ncom.facebook.arvr.quillplayer\ncom.facebook.orca\ncom.meta.curio.ruler\ncom.meta.curio.toybox",
+  "custom_path_whitelist": "Alarms\nAndroid\nAudiobooks\nDCIM\nDocuments\nNotifications\nPodcasts\nRecordings\nRingtones"
+}
